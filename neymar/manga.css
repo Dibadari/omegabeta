@@ -1,0 +1,145 @@
+.bg-dark-custom {
+  background-color: #1a1a1a !important;
+  border-bottom: 4px solid #ffcc00;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  font-family: 'Bangers', cursive;
+  font-size: 2.3rem;
+  color: #ffcc00 !important;
+}
+
+.navbar-brand:hover {
+  color: #e6b800 !important;
+}
+
+.nav-link {
+  color: #fff !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffcc00 !important;
+}
+/* Carrossel - MENOR + TEXTO UM POUCO MAIOR */
+.carousel-img {
+  height: 50vh;
+  object-fit: cover;
+  filter: brightness(0.9);
+}
+
+.carousel-caption {
+  background: rgba(255, 255, 255, 0.97);
+  color: #000;
+  padding: 1rem 1.5rem;           /* Aumentado um pouco (era 0.8rem 1.2rem) */
+  border: 3px solid #ffcc00;      /* Borda um pouco mais grossa (era 2px) */
+  border-radius: 12px;
+  bottom: 12%;
+  font-size: 1.1rem;              /* Base um pouco maior */
+  max-width: 88%;
+  margin: 0 auto;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); /* Sombra suave para destaque */
+}
+
+.carousel-caption h5 {
+  font-size: 1.5rem;              /* Aumentado de 1.3rem → mais visível */
+  margin: 0;
+  line-height: 1.2;
+  font-weight: 700;
+  color: #ffcc00;                 /* Texto amarelo (como antes) */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3); /* Leve sombra no texto */
+}
+/* Cards em linha com mesmo tamanho e alinhamento */
+#pre-venda .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #ffcc00;
+}
+
+#pre-venda .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+#pre-venda .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+#pre-venda .card-body {
+  background-color: #fff;
+}
+
+#pre-venda .card-title {
+  font-weight: 700;
+  color: #1a1a1a;
+  font-size: 1.1rem;
+}
+
+#pre-venda .card-text {
+  font-weight: 600;
+  color: #ffcc00;
+  font-size: 1.2rem;
+}
+
+#pre-venda .btn-primary {
+  background-color: #ffcc00;
+  border-color: #ffcc00;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+#pre-venda .btn-primary:hover {
+  background-color: #e6b800;
+  border-color: #e6b800;
+  color: #1a1a1a;
+}
+/* Cards em linha com mesmo tamanho e alinhamento */
+#destaques.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #ffcc00;
+}
+
+#destaques .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+#destaques .card-img-top {
+  height: 250px;
+  object-fit: cover;
+}
+
+#destaques .card-body {
+  background-color: #fff;
+}
+
+#destaques .card-title {
+  font-weight: 700;
+  color: #1a1a1a;
+  font-size: 1.1rem;
+}
+
+#destaques .card-text {
+  font-weight: 600;
+  color: #ffcc00;
+  font-size: 1.2rem;
+}
+
+#destaques .btn-primary {
+  background-color: #ffcc00;
+  border-color: #ffcc00;
+  color: #1a1a1a;
+  font-weight: 600;
+}
+
+#destaques .btn-primary:hover {
+  background-color: #e6b800;
+  border-color: #e6b800;
+  color: #1a1a1a;
+}

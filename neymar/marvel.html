@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Roboto:wght@400;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS Personalizado -->
+  <link rel="stylesheet" href="marvel.css">
+  <title>Document</title>
+</head>
+
+<body>
+  <!-- Navbar Cinza Escuro -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark-custom shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold text-warning" href="#">OMEGA</a>
+      <button class="navbar-toggler border-warning" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active text-white" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#pre-venda">Pré-venda</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#destaques">Destaques</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown">
+              Catálogo
+            </a>
+            <ul class="dropdown-menu border-warning shadow">
+              <li><a class="dropdown-item" href="dc.html">DC</a></li>
+              <li><a class="dropdown-item" href="indepe.html">Independente</a></li>
+              <li><a class="dropdown-item" href="manga.html">Mangá</a></li>
+            </ul>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2 search-input" type="search" placeholder="O que você procura?"
+            aria-label="Buscar">
+          <button class="btn btn-warning btn-search" type="submit">
+            <i class="fas fa-search"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+  <!-- Carrossel -->
+  <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="7.jpg" class="d-block w-100 carousel-img" alt="Novidades da semana">
+        <div class="carousel-caption d-none d-md-block">
+          <h5 class="display-4 fw-bold text-warning">Novidades da Semana!</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="8.jpg" class="d-block w-100 carousel-img" alt="Pré-vendas">
+        <div class="carousel-caption d-none d-md-block">
+          <h5 class="display-4 fw-bold text-warning">Pré-vendas Abertas</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="3.jpg" class="d-block w-100 carousel-img" alt="Coleções completas">
+        <div class="carousel-caption d-none d-md-block">
+          <h5 class="display-4 fw-bold text-warning">Coleções Completas</h5>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon bg-dark" aria-hidden="true"></span>
+      <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon bg-dark" aria-hidden="true"></span>
+      <span class="visually-hidden">Próximo</span>
+    </button>
+  </div>
+  <section class="container my-5 py-5 bg-light rounded-3 shadow-sm" id="pre-venda">
+  <h1 class="text-center display-3 mb-5 text-warning font-bangers">Pré-venda</h1>
+  <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="dm.jpg" class="custom-card-img" alt="Dinastia M">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">Dinastia M</h5>
+          <p class="card-text">R$299,90</p>
+          <a href="https://panini.com.br/dinastia-m-adinm001" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="bd.jpg" class="custom-card-img" alt="Deadpool/Batman">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">Deadpool/Batman - Capa Variante Exclusiva</h5>
+          <p class="card-text">R$28,90</p>
+          <a href="https://panini.com.br/deadpool-batman-capa-variante-exclusiva-loja-panini" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="punk-aranha.jpg" class="custom-card-img" alt="Punk-Aranha">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">Punk-Aranha: Corrida Armamentista</h5>
+          <p class="card-text">R$36,90</p>
+          <a href="https://panini.com.br/punk-aranha-corrida-armamentista" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DESTAQUES ===== -->
+<section class="container my-5 py-5 bg-light rounded-3 shadow-sm" id="destaques">
+  <h1 class="text-center display-3 mb-5 text-warning font-bangers">Destaques</h1>
+  <div class="row row-cols-1 row-cols-md-3 g-4 justify-content-center">
+    <!-- Repita o mesmo padrão para todos os cards -->
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="xm.jpg" class="custom-card-img" alt="X-Men">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">As Maiores Sagas Dos X-Men: Amanhecer Violento Parte 1</h5>
+          <p class="card-text">R$154,90</p>
+          <a href="https://panini.com.br/as-maiores-sagas-dos-x-men-amanhecer-violento-parte-1" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="sxm.jpg" class="custom-card-img" alt="Saga X-Men">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">A Saga Dos X-Men 06 (42)</h5>
+          <p class="card-text">R$45,90</p>
+          <a href="https://panini.com.br/a-saga-dos-x-men-06-42" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="sha.jpg" class="custom-card-img" alt="Saga Homem-Aranha">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">A Saga Do Homem-Aranha 9 (33)</h5>
+          <p class="card-text">R$45,90</p>
+          <a href="https://panini.com.br/a-saga-do-homem-aranha-9-33" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="ela.jpg" class="custom-card-img" alt="Elektra">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">Elektra Assassina</h5>
+          <p class="card-text">R$141,90</p>
+          <a href="https://panini.com.br/elektra-assassina-aelea001" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="qf.jpg" class="custom-card-img" alt="Quarteto Fantástico">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">Coleção Clássica Marvel: Nova Fase Vol. 11 - Quarteto Fantástico 15</h5>
+          <p class="card-text">R$39,90</p>
+          <a href="https://panini.com.br/colecao-classica-marvel-nova-fase-vol-11-quarteto-fantastico-15-dividir-e-conquistar" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100 shadow-sm custom-card">
+        <div class="custom-card-img-container">
+          <img src="ov.jpg" class="custom-card-img" alt="Vingadores">
+        </div>
+        <div class="card-body custom-card-body">
+          <h5 class="card-title">Os Vingadores Vol. 54</h5>
+          <p class="card-text">R$19,14</p>
+          <a href="https://panini.com.br/os-vingadores-vol-54" class="btn btn-primary">Compre Agora</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</body>
+
+</html>
